@@ -1,6 +1,8 @@
-# 🤖 Tic-Tac-Toe with AI (C++)
+# 🤖 Tic-Tac-Toe with AI (C++) — Modular Version
 
 A modular **Tic-Tac-Toe** game in **C++** featuring a **Player vs AI** mode with a simple attack/defend strategy, plus **Player vs Player** mode.
+
+> 🔗 **Note:** This is the **modular / multi-file version** of the same OOP Tic-Tac-Toe — the logic is split across separate class files (`.cpp` / `.h`) instead of one file. The **complete single-file OOP version** lives here: **[tic-tac-toe-oop-cpp](https://github.com/Yasir897/tic-tac-toe-oop-cpp)**.
 
 ## 🧩 Features
 - **Two modes:** Player vs AI 🤖 and Player vs Player 👥
